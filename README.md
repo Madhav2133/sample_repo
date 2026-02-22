@@ -69,6 +69,8 @@ The script outputs a processed image with detected markers drawn and prints the 
 
 ---
 
+Checkout more about README & Markdown: https://www.makeareadme.com/
+
 ## Tips for Writing a Good README
 
 - Keep it simple.
