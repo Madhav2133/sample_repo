@@ -69,16 +69,6 @@ The script outputs a processed image with detected markers drawn and prints the 
 
 ---
 
-## Optional Sections 
-
-You can also add:
-
-- Project (File) Structure
-- Known Issues / Troubleshooting
-- License & Author
-
-These are not needed for this course. Only add sections that are useful. Keep it clean and readable.
-
 ## Tips for Writing a Good README
 
 - Keep it simple.
@@ -88,4 +78,14 @@ These are not needed for this course. Only add sections that are useful. Keep it
 - Assume the reader knows nothing about your project.
 - Update the README when your project changes.
 
-A good README makes your project easy to understand and easy to use
+**A good README makes your project easy to understand and easy to use**
+
+## Optional Sections 
+
+You can also add:
+
+- Project (File) Structure
+- Known Issues / Troubleshooting
+- License & Author
+
+These are not needed for this course. Only add sections that are useful. Keep it clean and readable.
